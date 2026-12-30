@@ -274,7 +274,7 @@ export class ComputedSignalImpl<T, S extends QRLInternal = ComputeQRL<T>>
   }
 
   override set value(value: T) {
-    this.$flags$ &= ~ComputedSignalFlags.INVALID;
+    this.$flags$ &= ~(ComputedSignalFlags.INVALID | ComputedSignalFlags.CHECK);
     this.untrackedError = undefined;
     if (this.$flags$ & AsyncSignalFlags.ASYNC_MODE) {
       this.untrackedPending = false;

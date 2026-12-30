@@ -1606,3 +1606,34 @@ describe.each([
     }
   );
 });
+
+describe('useComputed$() writable value', () => {
+  // #9866: setting a computed right after a write to its source left the CHECK mark,
+  // so the next read pulled the source and computed the value again.
+  it('keeps a value set right after its source changes (#9866)', async () => {
+    const App = component$(() => {
+      const quantity = useSignal(1);
+      const price = useComputed$(() => quantity.value * 2);
+      const total = useComputed$(() => price.value + 1);
+      const log = useSignal('');
+      return (
+        <>
+          <button
+            onClick$={() => {
+              const before = total.value;
+              quantity.value++;
+              total.value = 100;
+              log.value = `${before}, then ${total.value}`;
+            }}
+          >
+            set
+          </button>
+          <p>{log.value}</p>
+        </>
+      );
+    });
+    const { container } = await domRender(<App />);
+    await trigger(container.element, 'button', 'click');
+    expect(container.document.querySelector('p')!.textContent).toBe('3, then 100');
+  });
+});

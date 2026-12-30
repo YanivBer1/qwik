@@ -1,5 +1,12 @@
 # @qwik.dev/react
 
+## 2.0.0-rc.7
+
+### Patch Changes
+
+- Updated dependencies [[`1f9aba9`](https://github.com/QwikDev/qwik/commit/1f9aba900bc1b996ccef50694a5317c2482eaa96), [`a96aae3`](https://github.com/QwikDev/qwik/commit/a96aae3df0de7f55cee8d2367beb874b364397a0), [`050f12e`](https://github.com/QwikDev/qwik/commit/050f12e6419ae9ceab851beef40e57048a7281ef), [`0389798`](https://github.com/QwikDev/qwik/commit/0389798862cae06b6dffc6a2f05d994bfea6e1f1), [`0389798`](https://github.com/QwikDev/qwik/commit/0389798862cae06b6dffc6a2f05d994bfea6e1f1), [`0389798`](https://github.com/QwikDev/qwik/commit/0389798862cae06b6dffc6a2f05d994bfea6e1f1), [`0389798`](https://github.com/QwikDev/qwik/commit/0389798862cae06b6dffc6a2f05d994bfea6e1f1), [`0389798`](https://github.com/QwikDev/qwik/commit/0389798862cae06b6dffc6a2f05d994bfea6e1f1), [`0389798`](https://github.com/QwikDev/qwik/commit/0389798862cae06b6dffc6a2f05d994bfea6e1f1), [`27ed1e3`](https://github.com/QwikDev/qwik/commit/27ed1e3af25500ec5dccedef5eee3bf563133b6e), [`560d2d4`](https://github.com/QwikDev/qwik/commit/560d2d4a388ac80b93abe47070765a0a3feabe31), [`2e71350`](https://github.com/QwikDev/qwik/commit/2e71350be93833471e7326f9e4c3af99c3bdcc70), [`55741ce`](https://github.com/QwikDev/qwik/commit/55741ce020958ba619edcb84ea84b35e0c0a7e60), [`e35dd0e`](https://github.com/QwikDev/qwik/commit/e35dd0e8a107deabf7c244031c2f2a62269d0688), [`e71d0b9`](https://github.com/QwikDev/qwik/commit/e71d0b9b4928720fc7cdbb096424693f0656aec8), [`56ba681`](https://github.com/QwikDev/qwik/commit/56ba68115d5ce9efa970de2cfee9ac89cee1e9b3), [`cf106f7`](https://github.com/QwikDev/qwik/commit/cf106f77a988bb4c8a841c486aced17e308a7031), [`e95a797`](https://github.com/QwikDev/qwik/commit/e95a797d69ae4d4213d65faa5f217ba27859addb), [`a0d1ac3`](https://github.com/QwikDev/qwik/commit/a0d1ac31bb23aad686eeda3a0c0a2d71cbd16ce3), [`95dd04e`](https://github.com/QwikDev/qwik/commit/95dd04e31ce69d022d29edc2a8657ec1c1f5e7d8), [`024933c`](https://github.com/QwikDev/qwik/commit/024933c3d3eddde7cd73cbe168c4dd1d984f64d3), [`e6aaf0d`](https://github.com/QwikDev/qwik/commit/e6aaf0ddb364023e72fbfa7d34034d39d47469a9), [`9643552`](https://github.com/QwikDev/qwik/commit/964355233b931d884dee07f421d3a3410c550f73), [`96eaf51`](https://github.com/QwikDev/qwik/commit/96eaf51811ec74f796ed7d9e2bf3b50ba4c0a82a)]:
+  - @qwik.dev/core@2.0.0-rc.7
+
 ## 2.0.0-rc.6
 
 ### Patch Changes
